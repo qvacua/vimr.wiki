@@ -1,1 +1,4 @@
-Welcome to the vimr wiki!
+VimR Wiki
+=========
+
+* [Open Quickly Behavior](../Open-Quickly-Behavior)
