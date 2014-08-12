@@ -56,4 +56,4 @@ A node can be added by typing `a` and then entering the name of the node to add.
 
 #### (c)opy
 
-* `m` can be used to copy the selected node to the named location. The user is prompted if this action would clobber an existing file.
+* `c` can be used to copy the selected node to the named location. The user is prompted if this action would clobber an existing file.
