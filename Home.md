@@ -4,6 +4,7 @@ VimR Wiki
 * [[Open Quickly Behavior]]
 * [[File Browser Actions]]
 * [[Command Line Use]]
+* [[Distinguishing VimR and MacVim in vimrc]]
 
 ### Some undocumented key shortcuts:
 * `⌘-1`: to focus the file browser
