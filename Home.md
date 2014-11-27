@@ -7,5 +7,5 @@ VimR Wiki
 * [[Distinguishing VimR and MacVim in vimrc]]
 
 ### Some undocumented key shortcuts:
-* `⌘-1`: to focus the file browser
+* `^-⌘-0`: to focus the file browser
 * `Esc`: to unfocus the file browser, ie to focus the Vim view again
