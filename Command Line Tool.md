@@ -10,7 +10,7 @@ This may not support all features of a vim or macvim command line, but it opens 
 
 ---
 
-_NOTE: The following is valid only for versions greater than `0.4.1-SNAPSHOT-20141216-2123`, which can be downloaded [here](http://taewon.de/snapshots)._
+_NOTE: The following is valid only for versions greater than `0.4.1-SNAPSHOT-20141216-2123`, which can be downloaded [here](http://taewon.de/snapshots/?C=M;O=D)._
 
 VimR does come with a command-line tool `vimr`.
 ```
