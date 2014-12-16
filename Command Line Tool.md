@@ -1,4 +1,4 @@
-VimR does not come with a command-line tool (as macvim does, for example) but the OS X `open` command can be used to get basic support:
+VimR does not come with a command line tool (as macvim does, for example) but the OS X `open` command can be used to get basic support:
 
 ```
 $ alias v="open -a VimR"
