@@ -3,7 +3,7 @@ VimR Wiki
 
 * [[Open Quickly Behavior]]
 * [[File Browser Actions]]
-* [[Command Line Use]]
+* [[Command Line Tool]]
 * [[Distinguishing VimR and MacVim in vimrc]]
 
 ### Some undocumented key shortcuts:
