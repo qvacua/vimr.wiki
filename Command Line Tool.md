@@ -3,7 +3,7 @@ VimR comes with a command-line tool `vimr`.
 $ vimr file1 file2 ...       # opens file1, file2, ... in tabs in the front most window.
 $ vimr -n file1 file2 ...    # opens file1, file2, ... in tabs in a new window.
 $ vimr -m file1 file2 ...    # opens file1, file2, ... in separate new windows
-$ vimr -l 10 file1           # go to line 10 of file (file1 is either opened or brought to front)
+$ vimr -l 10 file1           # go to line 10 of file1 (file1 is either opened or brought to front)
 $ vimr -h                    # show help
 ```
 It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI Tool..." button as shown below  
