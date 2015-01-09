@@ -5,4 +5,4 @@ vimr -l %line "%file"
 
 For example with [Skim](http://skim-app.sourceforge.net)
 
-Image TBD
+![](https://github.com/qvacua/vimr/blob/master/Meta/wiki/skim-inverse-search-setting.png)
