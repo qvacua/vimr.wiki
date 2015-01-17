@@ -18,6 +18,7 @@ open.quickly.ignore.patterns = */.git, */.hg, .DS_Store, */target
 Each pattern is treated as a shell wildcard pattern. If you want to ignore a whole folder like `.git`, begin the pattern with `*/`, then VimR will treat the pattern as a folder pattern and will ignore the whole folder. If a pattern does not start with `*/`, then only the name will be matched. Thus:
 
 * the pattern `*/.git` matches `/a/b/.git/c/d`
+* the pattern `.git` matches `/a/b/.git`, but does _not_ match `/a/b/.git/config`
 * the pattern `.gitignore` matches `/a/b/.gitignore`
 * the pattern `*.iml` matches `/a/b/c/test.iml`
 * the pattern `*/.git/*.config` matches `/a/b/.git/branch.config`
