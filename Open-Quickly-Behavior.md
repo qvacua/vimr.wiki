@@ -9,7 +9,6 @@ Note, that we do not yet handle symlinks, aliases, etc. correctly.
 
 ---
 
-_The following is a description of the upcoming version 0.6.0:_
 ## Ignore Pattern
 To filter out some folders or files, create `.vimr_rc` in your home folder with the following content
 ```
