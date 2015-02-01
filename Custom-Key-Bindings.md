@@ -12,7 +12,7 @@ If a key is set to blank, then the menu item will have no key binding. For insta
 ```
 global.keybinding.menuitem.file.save-as =
 ```
-will set the binding of `Save As...` to empty, i.e. Command-Shift-s will be forwarded to Vim. When a key is not set in `.vimr_rc`, the default binding is not changed.
+will set the binding of `Save As...` to empty, i.e. Command-Shift-s will be forwarded to Vim. When a key does not have an entry in `.vimr_rc`, the default binding is not changed.
 
 ### Modifiers
 * `@` for Command
