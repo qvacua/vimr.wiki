@@ -28,7 +28,7 @@ will set the binding of `Save As...` to empty, i.e. Command-Shift-s will be forw
 Each component of the binding is separated by `-`
 * `@-a` for Command a
 * `^-$-a` for Control Shift a
-* `@-A` for Command Shift a
+* `@-$-1` for Command Shift 1
 * `@--` for Command -
 * `^[` for Escape
 
