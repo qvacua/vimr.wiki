@@ -71,3 +71,12 @@ global.keybinding.menuitem.window.select-previous-tab
 global.keybinding.menuitem.window.bring-all-to-front
 global.keybinding.menuitem.help.vimr-help
 ```
+
+## Select n-th Tab Key Bindings
+
+To turn off or change the modifiers for the select n-th tab bindings, turned on to Command-[1-9] by default, you can use the following entries in `${HOME}/.vimr_rc`
+```
+global.keybinding.select-nth-tab.active = false
+global.keybinding.select-nth-tab.modifier = @-$
+```
+The characters and syntax for modifiers are the same as for the custom menu item customisation (described above), however you can only customise the modifiers. The possible values for `global.keybinding.select-nth-tab.active` are `true` and `false`.
