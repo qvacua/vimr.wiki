@@ -4,6 +4,7 @@ VimR Wiki
 * [[Open Quickly Behavior]]
 * [[File Browser Actions]]
 * [[Command Line Tool]]
+* [[Custom Key Bindings]]
 * [[Inverse Search for LaTeX]]
 * [[Distinguishing VimR and MacVim in vimrc]]
 
