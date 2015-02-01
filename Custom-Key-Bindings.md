@@ -21,7 +21,7 @@ will set the binding of `Save As...` to empty, i.e. Command-Shift-s will be forw
 * `$` for Shift
 
 ### Key Equivalent
-* Any one character (to avoid weird effect, you should use only alphanumeric characters and simple symbols like `-`, i.e. avoid characters like `µ`)
+* Any one character (to avoid weird effects, you should use only alphanumeric characters and simple symbols like `-`, i.e. avoid characters like `µ`)
 * `^[` for Escape
 
 ### Syntax
