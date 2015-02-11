@@ -15,7 +15,7 @@ To filter out some folders or files, create `.vimr_rc` in your home folder with 
 open.quickly.ignore.patterns = */.git, */.hg, .DS_Store, */target, */*.xcodeproj
 ```
 Shell wildcard patterns are supported, however following additional rules apply:
-* `*/FOLDER_NAME`: If a pattern begins with `*/`, then it is treated as a folder ignore pattern, i.e. all files in the folder are ignored (the absolute path is matched against `/FOLDER_NAME`). Otherwise only the file name is matched.
+* `*/FOLDER_NAME`: If a pattern begins with `*/`, then it is treated as a folder ignore pattern, i.e. all files in the folder are ignored (the absolute path is matched against `*/FOLDER_NAME`). Otherwise only the file name is matched.
 * `\` is treated as literal back slash
 
 Some examples are
