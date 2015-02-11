@@ -1,5 +1,3 @@
-[Work in Progress] _The following is a description for the upcoming version 0.7.0!_
-
 ## Menu Item Key Bindings
 You can customise the menu key bindings by putting the following in `${HOME}/.vimr_rc`
 ```
