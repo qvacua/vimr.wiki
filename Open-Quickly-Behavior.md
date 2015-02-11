@@ -14,11 +14,9 @@ To filter out some folders or files, create `.vimr_rc` in your home folder with 
 ```
 open.quickly.ignore.patterns = */.git, */.hg, .DS_Store, */target
 ```
-Following patterns are supported
-* `*/FOLDER_NAME`: If a pattern begins with `*/`, then it is treated as a folder ignore pattern, i.e. all files in the folder are ignored (the absolute path is matched against `/FOLDER_NAME`)
-* `*SUFFIX`: Use this pattern when you want to ignore for example all files with certain extension
-* `PREFIX*`: Use this pattern when you want to ignore all files having a prefix
-* `FILENAME`: Use this pattern to ignore files whose name exactly matches it
+Shell wildcard patterns are supported, however following additional rules apply:
+* `*/FOLDER_NAME`: If a pattern begins with `*/`, then it is treated as a folder ignore pattern, i.e. all files in the folder are ignored (the absolute path is matched against `/FOLDER_NAME`). Otherwise only the file name is matched.
+* `\` is treated as literal back slash
 
 Some examples are
 * the pattern `*/.git` matches `/a/b/.git/c/d`
@@ -26,3 +24,4 @@ Some examples are
 * the pattern `.gitignore` matches `/a/b/.gitignore`
 * the pattern `*.iml` matches `/a/b/c/test.iml`
 * the pattern `*/.git/some` matches `/a/b/.git/somepath/branch.config`
+* the pattern `*/*.xcodeproj` matches `/a/b/VimR.xcodeproj/project.xml`
