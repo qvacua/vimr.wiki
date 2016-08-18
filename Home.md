@@ -11,7 +11,7 @@ We recently, June 2016, started to migrate the MacVim backend (VimR-MacVim) to a
 
 * Turn it on in the Appearance Preferences.
 
-## VimR Specific settings in init.vim
+## VimR Specific Settings in init.vim
 
 ```VimL
 if has("gui_vimr")
