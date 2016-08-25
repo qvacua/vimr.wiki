@@ -194,7 +194,7 @@ vimr -l %line "%file"
 
 For example with [Skim](http://skim-app.sourceforge.net)
 
-![](https://github.com/qvacua/vimr/blob/master/Meta/wiki/skim-inverse-search-setting.png)
+![](https://github.com/qvacua/vimr/blob/macvim/master/Meta/wiki/skim-inverse-search-setting.png)
 
 ## Command Line Tool
 
@@ -207,7 +207,7 @@ $ vimr -l 10 file1           # go to line 10 of file1 (file1 is either opened or
 $ vimr -h                    # show help
 ```
 It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI Tool..." button as shown below  
-![](https://github.com/qvacua/vimr/blob/master/Meta/wiki/Preferences-General.png)  
+![](https://github.com/qvacua/vimr/blob/macvim/master/Meta/wiki/Preferences-General.png)  
 Save the tool in your `PATH`.
 
 The communication between the script and VimR is done via AppleScript. If you want to use AppleScript for above tasks, open the dictionary of VimR with Script Editor.
