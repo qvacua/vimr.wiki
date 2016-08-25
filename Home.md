@@ -38,7 +38,7 @@ optional arguments:
   -s          Open files in separate windows.
 ```
 
-It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI Tool..." button:
+It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI tool..." button:
 
 [[https://github.com/qvacua/vimr/blob/master/resources/copy-cli-tool-preferences.png|alt=Copy CLI tool button]]
 
