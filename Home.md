@@ -38,7 +38,9 @@ optional arguments:
   -s          Open files in separate windows.
 ```
 
-It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI Tool..." button.
+It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI Tool..." button:
+
+![](media/copy-cli-tool-preferences.png)
 
 ## VimR Specific Settings in init.vim
 
