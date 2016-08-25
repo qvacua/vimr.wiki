@@ -40,7 +40,7 @@ optional arguments:
 
 It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI Tool..." button:
 
-![](media/copy-cli-tool-preferences.png)
+[[https://github.com/qvacua/vimr/blob/master/resources/copy-cli-tool-preferences.png.png|alt=Copy CLI tool button]]
 
 ## VimR Specific Settings in init.vim
 
