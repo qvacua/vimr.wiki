@@ -11,6 +11,16 @@ We recently, June 2016, started to migrate the MacVim backend (VimR-MacVim) to a
 
 * Turn it on in the Appearance Preferences.
 
+## `$PATH` in VimR
+
+We set `$PATH` of neovim to the result of the following command:
+
+```bash
+$SHELL -l -c "env | grep '^PATH=' | sed 's/^PATH=//'" # without -l when $SHELL is tcsh
+```
+
+where we get `$SHELL` from `NSProcessInfo`.
+
 ## Command Line Tool
 
 VimR comes with a command line tool `vimr`:
