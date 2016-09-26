@@ -2,6 +2,10 @@
 
 We recently, June 2016, started to migrate the MacVim backend (VimR-MacVim) to a NeoVim backend (VimR-NeoVim). The old wiki can be found in [[VimR MacVim]].
 
+## `init.vim`
+
+* Don't forget to `set termguicolors` in your `init.vim`, e.g. `vim-airline` will look strange without this option set.
+
 ## Supported Gestures
 
 * Pinch to zoom in or out.
