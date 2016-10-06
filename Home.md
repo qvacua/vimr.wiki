@@ -4,7 +4,10 @@ We recently, June 2016, started to migrate the MacVim backend (VimR-MacVim) to a
 
 ## `init.vim`
 
-* Don't forget to `set termguicolors` in your `init.vim`, e.g. `vim-airline` will look strange without this option set.
+Don't forget to
+
+* `set termguicolors`: Otherwise `vim-airline` will look strange. However, there's still a small rendering issue: [GH-269](https://github.com/qvacua/vimr/issues/269)
+* `set title`: This will set the title of the window correctly.
 
 ## Supported Gestures
 
@@ -13,17 +16,11 @@ We recently, June 2016, started to migrate the MacVim backend (VimR-MacVim) to a
 
 ## Ligatures
 
-* Turn it on in the Appearance Preferences.
+* Ligatures are turned off by default. You can turn it on in the Appearance Preferences.
 
 ## `$PATH` in VimR
 
-We set `$PATH` of neovim to the result of the following command:
-
-```bash
-$SHELL -l -c "env | grep '^PATH=' | sed 's/^PATH=//'" # without -l when $SHELL is tcsh
-```
-
-where we get `$SHELL` from `NSProcessInfo`.
+We first `$SHELL` from `NSProcessInfo`, then use the shell to launch the NeoVim binary in the background. More description TBD.
 
 ## Command Line Tool
 
