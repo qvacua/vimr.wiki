@@ -16,7 +16,8 @@ Don't forget to
 
 ## Ligatures
 
-* Ligatures are turned off by default. You can turn it on in the Appearance Preferences.
+* Ligatures are turned off by default. You can turn it on in the Appearance Preferences:
+[[https://github.com/qvacua/vimr/blob/master/resources/ligatures-preferences.png|alt=Activate ligatures checkbox]]
 
 ## `$PATH` in VimR
 
