@@ -63,4 +63,8 @@ if has("gui_vimr")
 endif
 ```
 
-## TBD
+## Automatic Update
+
+If you want to be notified for snapshot builds, you can turn on Snapshot Update Channel in the Advanced preferences pane:
+
+[[https://github.com/qvacua/vimr/blob/master/resources/snapshot-update.png|alt=Use Snapshot Update Channel]]
