@@ -9,7 +9,14 @@ Don't forget to
 * `set termguicolors`: Otherwise `vim-airline` will look strange. However, there's still a small rendering issue: [GH-269](https://github.com/qvacua/vimr/issues/269)
 * `set title`: This will set the title of the window correctly.
 
-You may need to use `has(gui_vimr)` flag to not apply these settings to the plain neovim.
+You may want to check the `gui_vimr` flag to apply these settings only to VimR:
+
+```VimL
+if has("gui_vimr")
+" VimR specific settings like
+"	color xyz
+endif
+```
 
 ## Supported Gestures
 
@@ -55,15 +62,6 @@ optional arguments:
 It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI tool..." button:
 
 [[https://github.com/qvacua/vimr/blob/master/resources/copy-cli-tool-preferences.png|alt=Copy CLI tool button]]
-
-## VimR Specific Settings in init.vim
-
-```VimL
-if has("gui_vimr")
-" VimR specific settings like
-"	color xyz
-endif
-```
 
 ## Automatic Update
 
