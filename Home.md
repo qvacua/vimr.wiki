@@ -9,6 +9,8 @@ Don't forget to
 * `set termguicolors`: Otherwise `vim-airline` will look strange. However, there's still a small rendering issue: [GH-269](https://github.com/qvacua/vimr/issues/269)
 * `set title`: This will set the title of the window correctly.
 
+You may need to use `has(gui_vimr)` flag to not apply these settings to the plain neovim.
+
 ## Supported Gestures
 
 * Pinch to zoom in or out.
