@@ -1,20 +1,11 @@
-## UPDATE
-
-We recently, June 2016, started to migrate the MacVim backend (VimR-MacVim) to a NeoVim backend (VimR-NeoVim). The old wiki can be found in [[VimR MacVim]].
-
 ## `init.vim`
-
-Don't forget to
-
-* `set termguicolors`: Otherwise `vim-airline` will look strange. However, there's still a small rendering issue: [GH-269](https://github.com/qvacua/vimr/issues/269)
-* `set title`: This will set the title of the window correctly.
 
 You may want to check the `gui_vimr` flag to apply these settings only to VimR:
 
 ```VimL
 if has("gui_vimr")
-" VimR specific settings like
-"	color xyz
+" Here goes some VimR specific settings like
+  color xyz
 endif
 ```
 
@@ -25,12 +16,12 @@ endif
 
 ## Ligatures
 
-* Ligatures are turned off by default. You can turn it on in the Appearance Preferences:
+* Ligatures are turned off by default. Turn it on in the Appearance Preferences:
 [[https://github.com/qvacua/vimr/blob/master/resources/ligatures-preferences.png|alt=Activate ligatures checkbox]]
 
 ## `$PATH` in VimR
 
-We first `$SHELL` from `NSProcessInfo`, then use the shell to launch the NeoVim binary in the background. More description TBD.
+Make sure that the environment variable `SHELL` is set to a reasonable value: VimR uses `SHELL` to launch the Neovim background process.
 
 ## Command Line Tool
 
@@ -68,3 +59,7 @@ It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI tool..." bu
 If you want to be notified for snapshot builds, you can turn on Snapshot Update Channel in the Advanced preferences pane:
 
 [[https://github.com/qvacua/vimr/blob/master/resources/snapshot-update.png|alt=Use Snapshot Update Channel]]
+
+---
+
+The old wiki about the MacVim-based vimR can be found in [[VimR MacVim]].
