@@ -28,11 +28,13 @@ Make sure that the environment variable `SHELL` is set to a reasonable value: Vi
 VimR comes with a command line tool `vimr`:
 
 ```bash
-$ vimr file1 file2 ...     # opens file1, file2, ... in tabs in the front most window.
-$ vimr -n file1 file2 ...  # opens file1, file2, ... in tabs in a new window.
-$ vimr -s file1 file2 ...  # opens file1, file2, ... in separate new windows
-$ vimr --cwd /some/path    # set the working directory to /some/path
-$ vimr -h                  # show help
+$ vimr file1 file2 ...        # opens file1, file2, ... in tabs in the front most window.
+$ vimr -n file1 file2 ...     # opens file1, file2, ... in tabs in a new window.
+$ vimr -s file1 file2 ...     # opens file1, file2, ... in separate new windows
+$ vimr --nvim file1 file2 ... # forwards file1, file2, ... to the nvim process.
+$ vimr --wait                 # vimr tool waits till the corresponding GUI window gets closed.
+$ vimr --cwd /some/path       # set the working directory to /some/path
+$ vimr -h                     # show help
 usage: vimr [-h] [--dry-run] [--cwd CWD] [--wait] [--nvim] [-n | -s]
             [file [file ...]]
 
@@ -54,7 +56,13 @@ optional arguments:
   -n          Open files in tabs in a new window.
   -s          Open files in separate windows.
 ```
-
+For example to use VimR as `git difftool`, add the following to your `~/.gitconfig` 
+```
+[difftool "vimrdiff"]
+    cmd = vimr --wait --nvim -d $LOCAL $REMOTE
+[diff]
+    tool = vimrdiff
+```
 It can be installed via Preferences ➝ General ➝ "Copy 'vimr' CLI tool..." button:
 
 [[https://github.com/qvacua/vimr/blob/master/resources/copy-cli-tool-preferences.png|alt=Copy CLI tool button]]
