@@ -33,7 +33,8 @@ $ vimr -n file1 file2 ...  # opens file1, file2, ... in tabs in a new window.
 $ vimr -s file1 file2 ...  # opens file1, file2, ... in separate new windows
 $ vimr --cwd /some/path    # set the working directory to /some/path
 $ vimr -h                  # show help
-usage: vimr [-h] [--dry-run] [--cwd CWD] [-n | -s] [file [file ...]]
+usage: vimr [-h] [--dry-run] [--cwd CWD] [--wait] [--nvim] [-n | -s]
+            [file [file ...]]
 
 Open files in VimR: By default all files are open in tabs in the front most
 window or in a new window if there is none. The working directory will be set
@@ -46,6 +47,10 @@ optional arguments:
   -h, --help  show this help message and exit
   --dry-run   Just print the 'open' command.
   --cwd CWD   Set the working directory.
+  --wait      This command line tool will exit when the corresponding UI
+              window is closed.
+  --nvim      All other arguments (except --dry-run and --wait) will be passed
+              over to nvim.
   -n          Open files in tabs in a new window.
   -s          Open files in separate windows.
 ```
