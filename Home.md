@@ -44,6 +44,10 @@ You can use the following commands to control some of GUI elements
 
 If you want to execute some of these commands during startup, you must place them in `~/.config/nvim/ginit.vim`.
 
+## Scroll and Render Performance
+
+You can turn on concurrent computation of the glyphs in the Advanced Preferences. This may result in faster rendering depending on the situations. However, it will also have higher CPU usage.
+
 ## `$PATH` in VimR
 
 Make sure that the environment variable `SHELL` is set to a reasonable value: VimR uses `SHELL` to launch the Neovim background process.
