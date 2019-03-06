@@ -26,9 +26,23 @@ Ligatures are turned off by default. Turn it on in the Appearance Preferences:
 
 ## Customizing Keyboard Shortcuts
 
-(From 0.26.0) You can change shortcuts of menu items in the Shortcuts Preferences:
+You can change shortcuts of menu items in the Shortcuts Preferences:
 [[https://github.com/qvacua/vimr/blob/master/resources/shortcuts-pref.png|alt=Appearance Preferences]]
 Customized shortcuts will be displayed blue.
+
+## Commands From Within Neovim
+
+You can use the following commands to control some of GUI elements
+
+* `VimRMaximizeWindow`
+* `VimRToggleFullscreen`
+* `VimRHideTools`, `VimRToggleTools`, `VimRShowTools`
+* `VimRHideToolButtons`, `VimRToggleToolButtons`, `VimRShowToolButtons`
+* `VimRMakeSessionTemporary`: VimR does not store GUI settings, e.g. window size, visibility of tools and tool buttons.
+* `VimRSetFontAndSize "Some Font Name", 13`: Set the font and the size  to `Some Font Name` and `13`, respectively. The size must be an integer.
+* `VimRSetLinespacing 1.0`: Set the linespacing to `1.0`. The value must be a float.
+
+If you want to execute some of these commands during startup, you must place them in `~/.config/nvim/ginit.vim`.
 
 ## `$PATH` in VimR
 
