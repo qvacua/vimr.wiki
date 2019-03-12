@@ -9,6 +9,8 @@ if has("gui_vimr")
 endif
 ```
 
+Or you can place VimR specific settings in `~/.config/nvim/ginit.vim`.
+
 ## Supported Gestures
 
 * Pinch to zoom in or out.
