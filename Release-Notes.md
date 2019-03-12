@@ -1,4 +1,16 @@
+# 0.26.4-307
+
+* GH-709: Bugfix: Some Unicode characters were broken when ligatures are turned off.
+* Dependencies updates:
+    - ReactiveX/RxSwift@4.4.2
+    - Quick/nimble@8.0.1
+
+# 0.26.3-306
+
+* Bugfix: Memory leak.
+
 # 0.26.2-305
+
 * GH-425: Bind http server to localhost
 
 # 0.26.1-304
