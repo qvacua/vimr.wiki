@@ -1,4 +1,4 @@
-## `init.vim`
+## `init.vim`d
 
 You may want to check the `gui_vimr` flag in `init.vim` to apply some settings only to VimR:
 
