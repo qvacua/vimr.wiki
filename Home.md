@@ -3,7 +3,7 @@
 You may want to check the `gui_vimr` flag in `init.vim` to apply some settings only to VimR:
 
 ```VimL
-if has("gui_vimr")
+if g:gui_vimr == 1
   " Here goes some VimR specific settings like
   color xyz
 endif
